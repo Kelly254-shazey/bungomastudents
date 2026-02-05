@@ -4,9 +4,9 @@
   "description": "BUCCUSA Website Backend API",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js",
-    "build": "prisma generate",
+    "start": "node init && node server.js",
+    "dev": "node init && node server.js",
+    "build": "node init && prisma generate",
     "db:init": "prisma db push && prisma db seed",
     "postinstall": "prisma generate",
     "seed": "node prisma/seed.js",
